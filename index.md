@@ -44,7 +44,7 @@ My work spans production RAG at AWS Bedrock, MCP-based engineering automation, a
 
 Open-source & tools
 
-Developer tools and research I'm building in the open.
+Apps, developer tools, and research I'm building in the open.
 
  ~/human-hindsight 
 
@@ -59,6 +59,20 @@ Open your reflections locally to edit a preference or copy it into your next ses
  $   npx human-hindsight  
 
 [View on GitHub →](https://github.com/adityaarunsinghal/human-hindsight)
+
+ ~/offline-chess 
+
+![Offline Chess: four bots, move review and progress stats, alongside the Android chess board.](https://adityasinghal.com/static/images/offline-chess-banner.png)
+
+ ▸ Your next move. No connection needed.
+
+Free, open-source chess for Android. Play four built-in bots, review your moves, and follow your progress with a practice rating and local stats. No ads, no accounts, no tracking, and no Android permissions.
+
+The board, engine, pieces, and fonts are bundled, so even your first game works in airplane mode. Games save on your device; export backups or share them as PGN. The practice rating tracks your progress against these bots, not an official chess rating.
+
+[Download for Android →](https://github.com/adityaarunsinghal/offline-chess/releases/latest/download/offline-chess.apk)
+
+[View on GitHub →](https://github.com/adityaarunsinghal/offline-chess)
 
  ~/LLM-As-A-Judge-Prompt-Improver 
 
