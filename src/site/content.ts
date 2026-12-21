@@ -47,8 +47,9 @@ export const readingMap = [
   {
     heading: "Public projects",
     links: [
-      { name: "LLM-as-a-Judge Prompt Improver", url: "https://github.com/adityaarunsinghal/LLM-As-A-Judge-Prompt-Improver", description: "Prompt evaluation and improvement using scoring, cross-validation, error analysis, and an iterative optimization loop." },
       { name: "Human Hindsight", url: "https://github.com/adityaarunsinghal/human-hindsight", description: "Understand how you work. Codify your taste. Human Hindsight scans your instructions and corrections across Claude Code, Codex, Kiro, and OpenCode locally. After you approve calls to your coding tool’s provider, it automatically summarizes selected sessions, finds recurring preferences, and writes reusable prompts. You can also run suggest-subagents and approve its plan to generate specialist instructions." },
+      { name: "Offline Chess", url: "https://github.com/adityaarunsinghal/offline-chess", description: "Free, open-source chess for Android with four built-in bots, move review, a practice rating, and local progress stats. Works offline from the first game, with no ads, accounts, tracking, or Android permissions. Games stay on your device, with backup and PGN export. The practice rating is specific to these bots, not an official chess rating." },
+      { name: "LLM-as-a-Judge Prompt Improver", url: "https://github.com/adityaarunsinghal/LLM-As-A-Judge-Prompt-Improver", description: "Prompt evaluation and improvement using scoring, cross-validation, error analysis, and an iterative optimization loop." },
     ],
   },
   {
