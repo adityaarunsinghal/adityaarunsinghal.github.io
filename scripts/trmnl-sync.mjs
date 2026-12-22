@@ -154,11 +154,13 @@ async function main() {
     });
     
     if (!trmnlResponse.ok) {
-      const errorText = await trmnlResponse.text();
-      throw new Error(`TRMNL webhook failed: ${trmnlResponse.status} - ${errorText}`);
+      // TRMNL can echo the private webhook identifier in its error response.
+      const hint = trmnlResponse.status === 404
+        ? ' Check TRMNL_WEBHOOK_URL against the private plugin settings.'
+        : '';
+      throw new Error(`TRMNL webhook returned HTTP ${trmnlResponse.status}.${hint}`);
     }
-    
-    const responseData = await trmnlResponse.text();
+
     console.log('✅ Successfully synced to TRMNL!');
     
   } catch (error) {
